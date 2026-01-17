@@ -1,0 +1,7 @@
+# Dependências do projeto Obsidian Python Client
+# Este projeto usa apenas bibliotecas padrão do Python
+# Não há dependências externas necessárias
+
+# Se você quiser trabalhar com YAML frontmatter de forma mais avançada,
+# pode instalar o PyYAML (opcional):
+# pyyaml>=6.0
